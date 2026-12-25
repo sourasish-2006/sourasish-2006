@@ -9,5 +9,8 @@
     "render": "node profile/render.mjs",
     "build": "node profile/fetch.mjs && node profile/render.mjs",
     "preview": "node profile/render.mjs --serve"
+  },
+  "dependencies": {
+    "simple-icons": "^16.41.0"
   }
 }
