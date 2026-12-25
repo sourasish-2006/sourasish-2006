@@ -3,30 +3,33 @@ name: Generate Snake Animation
 on:
   # Run automatically every 24 hours
   schedule:
-    - cron: "0 0 * * *" 
-  
+    - cron: "0 0 * * *"
+
   # Allow manual trigger
   workflow_dispatch:
-  
+
   # Run on every push to the main branch
   push:
     branches:
-    - main
+      - main
+
+permissions:
+  contents: write
 
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    
+
     steps:
-      # Generates the snake animation
+      # Generates the snake animation matched to the crimson-red profile theme
       - name: Generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#e11d48&color_dots=#ebedf0,#fecdd3,#fb7185,#e11d48,#9f1239
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#f43f5e&color_dots=#1a2232,#4c0519,#881337,#e11d48,#fb7185
 
       # Push the SVG to the output branch
       - name: Push github-contribution-grid-snake.svg to the output branch

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="122" viewBox="0 0 860 122" role="img" aria-label="Connect with Sourasish Samadder">
+  <defs>
+    <clipPath id="footer-light-card-clip">
+      <rect x="1" y="1" width="858" height="120" rx="16"/>
+    </clipPath>
+    <linearGradient id="footer-light-pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e11d48" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes footer-light-blink {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes footer-light-slide {
+      0% { transform: translateX(-860px); }
+      100% { transform: translateX(860px); }
+    }
+    .footer-light-dot { animation: footer-light-blink 3s ease-in-out infinite; }
+    .footer-light-slide { animation: footer-light-slide 5.5s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#footer-light-card-clip)">
+    <rect x="0" y="0" width="860" height="122" fill="#ffffff"/>
+    
+      <a href="https://github.com/sourasish-2006" target="_blank" rel="noreferrer">
+        <rect x="28" y="22" width="158" height="54" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+        <rect x="40" y="35" width="28" height="28" rx="8" fill="#ffe4e6" stroke="#fda4af" stroke-width="0.8"/>
+        <g transform="translate(45.5, 40.5) scale(0.72)">
+          <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill="#e11d48"/>
+        </g>
+        <text x="77" y="45.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">GitHub</text>
+        <text x="77" y="60.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" fill="#475569">sourasish-2006</text>
+        <circle class="footer-light-dot" cx="174" cy="33" r="2.2" fill="#e11d48" style="animation-delay:0.00s"/>
+      </a>
+      <a href="https://linkedin.com/in/sourasish-samadder" target="_blank" rel="noreferrer">
+        <rect x="198" y="22" width="176" height="54" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+        <rect x="210" y="35" width="28" height="28" rx="8" fill="#ffe4e6" stroke="#fda4af" stroke-width="0.8"/>
+        <g transform="translate(215.5, 40.5) scale(0.72)">
+          <path d="M19 3A2 2 0 0121 5v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14zm-9.5 14v-6.5H7V17h2.5zM8.25 9.3a1.45 1.45 0 100-2.9 1.45 1.45 0 000 2.9zM17 17v-3.7c0-2-1.1-2.95-2.55-2.95-1.18 0-1.7.65-2 1.1v-.95H10V17h2.45v-3.2c0-.85.16-1.67 1.2-1.67 1.03 0 1.05.97 1.05 1.72V17H17z" fill="#e11d48"/>
+        </g>
+        <text x="247" y="45.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">LinkedIn</text>
+        <text x="247" y="60.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" fill="#475569">sourasish-samadder</text>
+        <circle class="footer-light-dot" cx="362" cy="33" r="2.2" fill="#e11d48" style="animation-delay:0.35s"/>
+      </a>
+      <a href="https://instagram.com/lowbatteryhuman_03" target="_blank" rel="noreferrer">
+        <rect x="386" y="22" width="192" height="54" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+        <rect x="398" y="35" width="28" height="28" rx="8" fill="#ffe4e6" stroke="#fda4af" stroke-width="0.8"/>
+        <g transform="translate(403.5, 40.5) scale(0.72)">
+          <path d="M7.5 2h9A5.5 5.5 0 0122 7.5v9a5.5 5.5 0 01-5.5 5.5h-9A5.5 5.5 0 012 16.5v-9A5.5 5.5 0 017.5 2zm0 2A3.5 3.5 0 004 7.5v9A3.5 3.5 0 007.5 20h9a3.5 3.5 0 003.5-3.5v-9A3.5 3.5 0 0016.5 4h-9zm4.5 3.5a4.5 4.5 0 110 9 4.5 4.5 0 010-9zm0 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5zm4.8-2.6a1.1 1.1 0 110 2.2 1.1 1.1 0 010-2.2z" fill="#e11d48"/>
+        </g>
+        <text x="435" y="45.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Instagram</text>
+        <text x="435" y="60.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" fill="#475569">@lowbatteryhuman_03</text>
+        <circle class="footer-light-dot" cx="566" cy="33" r="2.2" fill="#e11d48" style="animation-delay:0.70s"/>
+      </a>
+      <a href="mailto:samaddersourasish2006@gmail.com" target="_blank" rel="noreferrer">
+        <rect x="590" y="22" width="242" height="54" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+        <rect x="602" y="35" width="28" height="28" rx="8" fill="#ffe4e6" stroke="#fda4af" stroke-width="0.8"/>
+        <g transform="translate(607.5, 40.5) scale(0.72)">
+          <path d="M4 5h16a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V7a2 2 0 012-2zm0 2.2l8 5.2 8-5.2V7l-8 5-8-5v.2zm0 2.3V17h16V9.5l-8 5.2-8-5.2z" fill="#e11d48"/>
+        </g>
+        <text x="639" y="45.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Email</text>
+        <text x="639" y="60.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#475569">samaddersourasish2006@gmail.com</text>
+        <circle class="footer-light-dot" cx="820" cy="33" r="2.2" fill="#e11d48" style="animation-delay:1.05s"/>
+      </a>
+    <line x1="28" y1="92" x2="832" y2="92" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="430" y="108" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Sourasish Samadder  •  Kolkata, India  •  Automated SVG cards updated daily via GitHub Actions</text>
+    <rect class="footer-light-slide" x="0" y="119" width="860" height="3" fill="url(#footer-light-pulse)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="858.5" height="120.5" rx="16" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sourasish Samadder — Profile Cards Preview</title>
+  <style>
+    :root {
+      --page-bg: #f6f8fa;
+      --bar-bg: rgba(255, 255, 255, 0.88);
+      --bar-border: #d0d7de;
+      --text: #1f2328;
+      --muted: #656d76;
+      --accent: #e11d48;
+      --chip-bg: #ffffff;
+    }
+    html[data-theme="dark"] {
+      --page-bg: #010409;
+      --bar-bg: rgba(13, 17, 23, 0.88);
+      --bar-border: #30363d;
+      --text: #e6edf3;
+      --muted: #8d96a0;
+      --accent: #f43f5e;
+      --chip-bg: #161b22;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--page-bg);
+      color: var(--text);
+      transition: background 200ms ease, color 200ms ease;
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 24px;
+      background: var(--bar-bg);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--bar-border);
+    }
+    .title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+    .meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid #f59e0b;
+      color: #f59e0b;
+      background: var(--chip-bg);
+    }
+    .toggle {
+      appearance: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--bar-border);
+      background: var(--chip-bg);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .toggle:hover {
+      border-color: var(--accent);
+    }
+    main {
+      max-width: 900px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+    .card {
+      width: 100%;
+      max-width: 860px;
+      display: block;
+      height: auto;
+      border-radius: 16px;
+    }
+    .snake-frame {
+      width: 100%;
+      max-width: 860px;
+      padding: 14px 18px;
+      border-radius: 16px;
+      border: 1px solid var(--bar-border);
+      background: var(--chip-bg);
+    }
+    .snake-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .links-row {
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+      margin-top: -6px;
+    }
+    .links-row a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .links-row a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .avatar-strip {
+      width: 100%;
+      max-width: 860px;
+      margin-top: 12px;
+      padding: 16px 20px;
+      border-radius: 14px;
+      border: 1px solid var(--bar-border);
+      background: var(--chip-bg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .avatar-pair {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .avatar-pair img {
+      width: 80px;
+      height: 80px;
+      border-radius: 10px;
+      border: 1px solid var(--bar-border);
+      object-fit: cover;
+    }
+    .avatar-label {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .avatar-label strong {
+      display: block;
+      color: var(--text);
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <div class="title">
+      <span class="dot"></span>
+      <span>sourasish-2006 / README Preview</span>
+    </div>
+    <div class="meta">
+      <span class="status">● Sample data</span>
+      <button class="toggle" id="themeToggle" type="button" aria-label="Toggle color theme">
+        <span id="toggleIcon">☀️</span>
+        <span id="toggleLabel">Switch to Light</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <img class="card" data-card="hero" src="./generated/hero-dark.svg" alt="Hero card" />
+    <img class="card" data-card="stats" src="./generated/stats-dark.svg" alt="Stats card" />
+    <div class="snake-frame"><img id="snakeImg" src="https://raw.githubusercontent.com/sourasish-2006/sourasish-2006/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" /></div>
+    <img class="card" data-card="stack" src="./generated/stack-dark.svg" alt="Tech stack card" />
+    <img class="card" data-card="projects" src="./generated/projects-dark.svg" alt="Featured projects card" />
+    <div class="links-row"><strong>Featured:</strong> <a href="https://github.com/sourasish-2006/time-complexity-calculator" target="_blank" rel="noreferrer">Time Complexity Calculator</a> <span>·</span> <a href="https://github.com/sourasish-2006/University-Management-System" target="_blank" rel="noreferrer">University Management System</a> <span>·</span> <a href="https://github.com/sourasish-2006/superstore-sales-analysis" target="_blank" rel="noreferrer">Superstore Sales Analysis</a> <span>·</span> <a href="https://github.com/sourasish-2006/KnowWeather" target="_blank" rel="noreferrer">KnowWeather</a></div>
+    <img class="card" data-card="footer" src="./generated/footer-dark.svg" alt="Social links footer" />
+    <div class="links-row"><strong>Connect:</strong> <a href="https://github.com/sourasish-2006" target="_blank" rel="noreferrer">GitHub</a> <span>·</span> <a href="https://linkedin.com/in/sourasish-samadder" target="_blank" rel="noreferrer">LinkedIn</a> <span>·</span> <a href="https://instagram.com/lowbatteryhuman_03" target="_blank" rel="noreferrer">Instagram</a> <span>·</span> <a href="mailto:samaddersourasish2006@gmail.com" target="_blank" rel="noreferrer">Email</a></div>
+  </main>
+
+  <script>
+    const root = document.documentElement;
+    const btn = document.getElementById('themeToggle');
+    const icon = document.getElementById('toggleIcon');
+    const label = document.getElementById('toggleLabel');
+    const cards = document.querySelectorAll('img[data-card]');
+    const snakeImg = document.getElementById('snakeImg');
+
+    function applyTheme(theme) {
+      root.setAttribute('data-theme', theme);
+      cards.forEach((img) => {
+        const name = img.getAttribute('data-card');
+        img.src = './generated/' + name + '-' + theme + '.svg';
+      });
+      if (snakeImg) {
+        snakeImg.src = theme === 'dark' ? 'https://raw.githubusercontent.com/sourasish-2006/sourasish-2006/output/github-contribution-grid-snake-dark.svg' : 'https://raw.githubusercontent.com/sourasish-2006/sourasish-2006/output/github-contribution-grid-snake.svg';
+      }
+      if (theme === 'dark') {
+        icon.textContent = '☀️';
+        label.textContent = 'Switch to Light';
+      } else {
+        icon.textContent = '🌙';
+        label.textContent = 'Switch to Dark';
+      }
+      try { localStorage.setItem('profile-preview-theme', theme); } catch {}
+    }
+
+    const saved = (() => {
+      try { return localStorage.getItem('profile-preview-theme'); } catch { return null; }
+    })();
+    applyTheme(saved === 'light' ? 'light' : 'dark');
+
+    btn.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+    });
+  </script>
+</body>
+</html>

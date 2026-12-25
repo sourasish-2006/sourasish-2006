@@ -1,0 +1,13 @@
+{
+  "name": "sourasish-2006-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated animated SVG profile cards for github.com/sourasish-2006",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "preview": "node profile/render.mjs --serve"
+  }
+}

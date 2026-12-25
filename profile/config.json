@@ -1,0 +1,169 @@
+{
+  "username": "sourasish-2006",
+  "fullName": "Sourasish Samadder",
+  "shortName": "SOURA",
+  "role": "Full-Stack Developer & ML Enthusiast",
+  "location": "Kolkata, India",
+  "tagline": "Building scalable web apps & intelligent systems",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "gridSize": 40,
+    "crop": {
+      "left": 0.165,
+      "top": 0.02,
+      "width": 0.56,
+      "height": 0.56
+    },
+    "paletteLevels": 32,
+    "contrast": 1.06,
+    "saturation": 1.03
+  },
+  "badges": [
+    "Full-Stack",
+    "Machine Learning",
+    "Open Source"
+  ],
+  "stack": [
+    { "name": "React", "category": "Frontend", "mark": "Re", "color": "#61dafb" },
+    { "name": "Next.js", "category": "Frontend", "mark": "Nx", "color": "#94a3b8" },
+    { "name": "Node.js", "category": "Backend", "mark": "No", "color": "#4ade80" },
+    { "name": "Express", "category": "Backend", "mark": "Ex", "color": "#a3a3a3" },
+    { "name": "MongoDB", "category": "Database", "mark": "Mg", "color": "#22c55e" },
+    { "name": "Firebase", "category": "Cloud", "mark": "Fb", "color": "#f59e0b" },
+    { "name": "Python", "category": "Language", "mark": "Py", "color": "#38bdf8" },
+    { "name": "C++", "category": "Language", "mark": "C+", "color": "#60a5fa" },
+    { "name": "Java", "category": "Language", "mark": "Jv", "color": "#f97316" },
+    { "name": "Tailwind CSS", "category": "Styling", "mark": "Tw", "color": "#2dd4bf" },
+    { "name": "PyTorch", "category": "ML / AI", "mark": "Pt", "color": "#ef4444" },
+    { "name": "FastAPI", "category": "Backend", "mark": "Fa", "color": "#14b8a6" },
+    { "name": "SQLite", "category": "Database", "mark": "Sq", "color": "#60a5fa" },
+    { "name": "Git", "category": "DevOps", "mark": "Gt", "color": "#f43f5e" },
+    { "name": "Vercel", "category": "Deploy", "mark": "Vc", "color": "#cbd5e1" },
+    { "name": "Tableau", "category": "Analytics", "mark": "Tb", "color": "#fb923c" }
+  ],
+  "projects": [
+    {
+      "name": "Time Complexity Calculator",
+      "url": "https://github.com/sourasish-2006/time-complexity-calculator",
+      "summary": "A VS Code extension powered by the Gemini API that estimates Big-O worst-case time complexity directly in the editor.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": ["VS Code", "Gemini API", "DevTools"]
+    },
+    {
+      "name": "University Management System",
+      "url": "https://github.com/sourasish-2006/University-Management-System",
+      "summary": "A full-stack application for managing university courses, student records, and administrative workflows.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["Full-Stack", "Web App", "Database"]
+    },
+    {
+      "name": "Superstore Sales Analysis",
+      "url": "https://github.com/sourasish-2006/superstore-sales-analysis",
+      "summary": "An end-to-end retail dataset analysis uncovering sales trends, regional profitability, and customer insights.",
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "tags": ["Data Science", "Analytics", "Visualization"]
+    },
+    {
+      "name": "KnowWeather",
+      "url": "https://github.com/sourasish-2006/KnowWeather",
+      "summary": "A responsive real-time weather forecasting web app powered by WeatherAPI.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["WeatherAPI", "Frontend", "Responsive"]
+    }
+  ],
+  "links": {
+    "github": {
+      "label": "GitHub",
+      "handle": "sourasish-2006",
+      "url": "https://github.com/sourasish-2006"
+    },
+    "linkedin": {
+      "label": "LinkedIn",
+      "handle": "sourasish-samadder",
+      "url": "https://linkedin.com/in/sourasish-samadder"
+    },
+    "instagram": {
+      "label": "Instagram",
+      "handle": "@lowbatteryhuman_03",
+      "url": "https://instagram.com/lowbatteryhuman_03"
+    },
+    "email": {
+      "label": "Email",
+      "handle": "samaddersourasish2006@gmail.com",
+      "url": "mailto:samaddersourasish2006@gmail.com"
+    }
+  },
+  "theme": {
+    "accentName": "crimson",
+    "light": {
+      "bg": "#ffffff",
+      "surface": "#f8fafc",
+      "surfaceAlt": "#f1f5f9",
+      "border": "#e2e8f0",
+      "borderStrong": "#cbd5e1",
+      "text": "#0f172a",
+      "textMuted": "#475569",
+      "textSubtle": "#64748b",
+      "accent": "#e11d48",
+      "accentBright": "#be123c",
+      "accentSoft": "#ffe4e6",
+      "accentBorder": "#fda4af",
+      "success": "#059669",
+      "successSoft": "#d1fae5",
+      "sample": "#b45309",
+      "sampleSoft": "#fef3c7",
+      "gridDot": "#e2e8f0",
+      "contrib": ["#ebedf0", "#fecdd3", "#fb7185", "#e11d48", "#9f1239"],
+      "pixelFrameBg": "#fff1f2",
+      "cardShadow": "rgba(15, 23, 42, 0.04)"
+    },
+    "dark": {
+      "bg": "#0d1117",
+      "surface": "#131924",
+      "surfaceAlt": "#1b2333",
+      "border": "#263042",
+      "borderStrong": "#364156",
+      "text": "#f1f5f9",
+      "textMuted": "#94a3b8",
+      "textSubtle": "#64748b",
+      "accent": "#f43f5e",
+      "accentBright": "#fb7185",
+      "accentSoft": "#4c0519",
+      "accentBorder": "#9f1239",
+      "success": "#34d399",
+      "successSoft": "#064e3b",
+      "sample": "#fbbf24",
+      "sampleSoft": "#451a03",
+      "gridDot": "#1e2738",
+      "contrib": ["#1a2232", "#4c0519", "#881337", "#e11d48", "#fb7185"],
+      "pixelFrameBg": "#191119",
+      "cardShadow": "rgba(0, 0, 0, 0.25)"
+    }
+  },
+  "languageColors": {
+    "TypeScript": "#3178c6",
+    "JavaScript": "#f1e05a",
+    "Python": "#3572a5",
+    "HTML": "#e34c26",
+    "CSS": "#663399",
+    "C++": "#f34b7d",
+    "Java": "#b07219",
+    "Jupyter Notebook": "#da5b0b",
+    "Shell": "#89e051",
+    "Other": "#94a3b8"
+  },
+  "outputDir": "profile/generated",
+  "dataPath": "profile/data.json",
+  "readmePath": "README.md",
+  "previewPath": "profile/preview.html",
+  "snake": {
+    "enabled": true,
+    "branch": "output",
+    "lightFile": "github-contribution-grid-snake.svg",
+    "darkFile": "github-contribution-grid-snake-dark.svg"
+  }
+}
