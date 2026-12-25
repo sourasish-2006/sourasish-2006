@@ -2,6 +2,50 @@ import { readFile, writeFile, mkdir, unlink } from 'node:fs/promises';
 import { dirname, resolve, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import http from 'node:http';
+import * as simpleIcons from 'simple-icons';
+
+const STACK_ICON_KEYS = {
+  React: 'siReact',
+  'Next.js': 'siNextdotjs',
+  'Node.js': 'siNodedotjs',
+  Express: 'siExpress',
+  MongoDB: 'siMongodb',
+  Firebase: 'siFirebase',
+  Python: 'siPython',
+  'C++': 'siCplusplus',
+  Java: 'siOpenjdk',
+  'Tailwind CSS': 'siTailwindcss',
+  PyTorch: 'siPytorch',
+  FastAPI: 'siFastapi',
+  SQLite: 'siSqlite',
+  Git: 'siGit',
+  Vercel: 'siVercel',
+  Tableau: 'siTableau',
+};
+
+// Fallback 24x24 path for Tableau (removed from simple-icons v13+)
+const FALLBACK_ICONS = {
+  Tableau: {
+    hex: 'E97627',
+    path: 'M11.2 1h1.6v2.6h2.6v1.6h-2.6v2.6h-1.6V5.2H8.6V3.6h2.6V1zm0 15.2h1.6v2.6h2.6v1.6h-2.6V23h-1.6v-2.6H8.6v-1.6h2.6v-2.6zM1 11.2h2.6V8.6h1.6v2.6h2.6v1.6H5.2v2.6H3.6v-2.6H1v-1.6zm15.2 0h2.6V8.6h1.6v2.6H23v1.6h-2.6v2.6h-1.6v-2.6h-2.6v-1.6zM11 8.4h2v2.6h2.6v2H13v2.6h-2V13H8.4v-2H11V8.4zM4.7 4.2h1.2v1.5h1.5v1.2H5.9v1.5H4.7V6.9H3.2V5.7h1.5V4.2zm13.4 0h1.2v1.5h1.5v1.2h-1.5v1.5h-1.2V6.9h-1.5V5.7h1.5V4.2zM4.7 15.6h1.2v1.5h1.5v1.2H5.9v1.5H4.7v-1.5H3.2v-1.2h1.5v-1.5zm13.4 0h1.2v1.5h1.5v1.2h-1.5v1.5h-1.2v-1.5h-1.5v-1.2h1.5v-1.5z',
+  },
+};
+
+function isDarkHex(hex) {
+  const clean = String(hex || '').replace('#', '');
+  if (clean.length !== 6) return false;
+  const r = parseInt(clean.slice(0, 2), 16);
+  const g = parseInt(clean.slice(2, 4), 16);
+  const b = parseInt(clean.slice(4, 6), 16);
+  const luminance = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+  return luminance < 0.25;
+}
+
+function resolveStackIcon(name) {
+  const key = STACK_ICON_KEYS[name];
+  if (key && simpleIcons[key]) return simpleIcons[key];
+  return FALLBACK_ICONS[name] || null;
+}
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -514,11 +558,21 @@ function renderStackSvg(config, mode) {
       const y = startY + row * (tileH + gapY);
       const delay = ((idx % 8) * 0.28).toFixed(2);
       const accentColor = item.color || t.accent;
+      const icon = resolveStackIcon(item.name);
+      const rawHex = icon ? `#${icon.hex}` : accentColor;
+      const isMonoDark = icon && isDarkHex(icon.hex);
+      const iconFill = isMonoDark
+        ? (mode === 'dark' ? '#f1f5f9' : rawHex)
+        : rawHex;
+      const badgeFill = isMonoDark && mode === 'dark' ? '#e2e8f0' : rawHex;
+      const iconContent = icon
+        ? `<svg x="${x + 14}" y="${y + 14}" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="${icon.path}" fill="${iconFill}"/></svg>`
+        : `<text x="${x + 22}" y="${y + 25.8}" text-anchor="middle" font-family="${MONO_FONT}" font-size="10.5" font-weight="800" fill="${mode === 'dark' ? accentColor : t.text}">${esc(item.mark || item.name.slice(0, 2))}</text>`;
       return `
       <g class="${id}-tile" style="animation-delay:${delay}s">
         <rect x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="10" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
-        <rect x="${x + 9}" y="${y + 9}" width="26" height="26" rx="7" fill="${accentColor}" fill-opacity="${mode === 'dark' ? '0.16' : '0.14'}" stroke="${accentColor}" stroke-opacity="0.45" stroke-width="1"/>
-        <text x="${x + 22}" y="${y + 25.8}" text-anchor="middle" font-family="${MONO_FONT}" font-size="10.5" font-weight="800" fill="${mode === 'dark' ? accentColor : t.text}">${esc(item.mark || item.name.slice(0, 2))}</text>
+        <rect x="${x + 9}" y="${y + 9}" width="26" height="26" rx="7" fill="${badgeFill}" fill-opacity="${mode === 'dark' ? '0.14' : '0.11'}" stroke="${badgeFill}" stroke-opacity="${isMonoDark ? '0.28' : '0.4'}" stroke-width="1"/>
+        ${iconContent}
         <text x="${x + 44}" y="${y + 20}" font-family="${SANS_FONT}" font-size="12.5" font-weight="700" fill="${t.text}">${esc(item.name)}</text>
         <text x="${x + 44}" y="${y + 34}" font-family="${MONO_FONT}" font-size="9.2" fill="${t.textSubtle}">${esc(item.category || 'Tool')}</text>
         <circle class="${id}-pip" cx="${x + tileW - 14}" cy="${y + 22}" r="2.3" fill="${accentColor}" style="animation-delay:${delay}s"/>
