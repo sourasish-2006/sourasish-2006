@@ -2,10 +2,10 @@
   "username": "sourasish-2006",
   "isSample": false,
   "sourceLabel": "Live data",
-  "fetchedAt": "2026-12-26T05:00:08.513Z",
+  "fetchedAt": "2026-12-27T04:49:19.772Z",
   "stats": {
-    "contributions": 100,
-    "commits": 69,
+    "contributions": 101,
+    "commits": 70,
     "pullRequests": 8,
     "issues": 0,
     "publicRepos": 18,
@@ -13,83 +13,44 @@
     "forks": 0,
     "followers": 2,
     "following": 5,
-    "currentStreak": 5,
-    "longestStreak": 5
+    "currentStreak": 6,
+    "longestStreak": 6
   },
   "languages": [
     {
       "name": "Jupyter Notebook",
-      "percent": 39.2,
+      "percent": 37.1,
       "color": "#da5b0b"
     },
     {
-      "name": "JavaScript",
-      "percent": 17.9,
-      "color": "#f1e05a"
-    },
-    {
       "name": "TypeScript",
-      "percent": 15.3,
+      "percent": 20,
       "color": "#3178c6"
     },
     {
+      "name": "JavaScript",
+      "percent": 16.9,
+      "color": "#f1e05a"
+    },
+    {
       "name": "Python",
-      "percent": 12.6,
+      "percent": 12,
       "color": "#3572a5"
     },
     {
       "name": "HTML",
-      "percent": 8.6,
+      "percent": 8.1,
       "color": "#e34c26"
     },
     {
       "name": "CSS",
-      "percent": 6.4,
+      "percent": 5.9,
       "color": "#663399"
     }
   ],
   "calendar": {
-    "totalContributions": 100,
+    "totalContributions": 101,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-12-21",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-22",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-23",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-24",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-25",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-26",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-27",
-            "count": 0,
-            "level": 0
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -2113,6 +2074,15 @@
           },
           {
             "date": "2026-12-26",
+            "count": 1,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-27",
             "count": 0,
             "level": 0
           }
