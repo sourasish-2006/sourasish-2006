@@ -2,39 +2,39 @@
   "username": "sourasish-2006",
   "isSample": false,
   "sourceLabel": "Live data",
-  "fetchedAt": "2026-12-31T05:29:42.828Z",
+  "fetchedAt": "2027-01-01T05:50:54.425Z",
   "stats": {
-    "contributions": 113,
-    "commits": 81,
+    "contributions": 119,
+    "commits": 87,
     "pullRequests": 8,
     "issues": 0,
     "publicRepos": 21,
-    "stars": 4,
+    "stars": 5,
     "forks": 0,
     "followers": 2,
     "following": 5,
-    "currentStreak": 1,
+    "currentStreak": 2,
     "longestStreak": 7
   },
   "languages": [
     {
       "name": "Jupyter Notebook",
-      "percent": 58.4,
+      "percent": 58.1,
       "color": "#da5b0b"
     },
     {
       "name": "TypeScript",
-      "percent": 12.3,
+      "percent": 12.8,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "percent": 11.7,
+      "percent": 11.6,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
-      "percent": 7.7,
+      "percent": 7.6,
       "color": "#3572a5"
     },
     {
@@ -49,7 +49,7 @@
     }
   ],
   "calendar": {
-    "totalContributions": 113,
+    "totalContributions": 119,
     "weeks": [
       {
         "contributionDays": [
@@ -2103,6 +2103,11 @@
           },
           {
             "date": "2026-12-31",
+            "count": 6,
+            "level": 3
+          },
+          {
+            "date": "2027-01-01",
             "count": 0,
             "level": 0
           }
