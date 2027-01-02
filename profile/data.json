@@ -2,7 +2,7 @@
   "username": "sourasish-2006",
   "isSample": false,
   "sourceLabel": "Live data",
-  "fetchedAt": "2027-01-01T05:50:54.425Z",
+  "fetchedAt": "2027-01-02T05:18:17.258Z",
   "stats": {
     "contributions": 119,
     "commits": 87,
@@ -13,7 +13,7 @@
     "forks": 0,
     "followers": 2,
     "following": 5,
-    "currentStreak": 2,
+    "currentStreak": 0,
     "longestStreak": 7
   },
   "languages": [
@@ -2108,6 +2108,11 @@
           },
           {
             "date": "2027-01-01",
+            "count": 0,
+            "level": 0
+          },
+          {
+            "date": "2027-01-02",
             "count": 0,
             "level": 0
           }
